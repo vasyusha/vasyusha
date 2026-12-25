@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="232" viewBox="0 0 480 232">
+<title>Активность на GitHub</title>
+<rect x=".75" y=".75" width="478.5" height="230.5" rx="19" fill="#171827" stroke="#38384F" stroke-width="1.5"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#F6F5FF">
+<text x="26" y="40" font-weight="700" font-size="21">Активность на GitHub</text>
+<text x="451" y="39" text-anchor="end" font-family="monospace" font-size="13" fill="#A99BFF">/ 01</text>
+<path d="M26 57H454" stroke="#38384F"/>
+<g transform="translate(0 92)">
+<rect x="26" y="-17" width="34" height="34" rx="10" fill="#2C2949"/>
+<path transform="translate(33 -10)" d="M3 2h14v16H3z M7 2v16 M10 7h4" stroke="#B6A9FF" fill="none" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="75" y="6" fill="#D6D8E9" font-size="17">Публичные репозитории</text>
+<text x="452" y="8" text-anchor="end" font-weight="700" font-size="25">3</text></g><g transform="translate(0 143)">
+<rect x="26" y="-17" width="34" height="34" rx="10" fill="#2C2949"/>
+<path transform="translate(33 -10)" d="M0 10h5m10 0h5 M15 10a5 5 0 1 1-10 0a5 5 0 1 1 10 0" stroke="#B6A9FF" fill="none" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="75" y="6" fill="#D6D8E9" font-size="17">Коммиты за 365 дней</text>
+<text x="452" y="8" text-anchor="end" font-weight="700" font-size="25">4</text></g><g transform="translate(0 194)">
+<rect x="26" y="-17" width="34" height="34" rx="10" fill="#2C2949"/>
+<path transform="translate(33 -10)" d="M10 1l3 6 6 1-4.5 4.5 1 6-5.5-3-5.5 3 1-6L1 8l6-1z" stroke="#B6A9FF" fill="none" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="75" y="6" fill="#D6D8E9" font-size="17">Звёзды репозиториев</text>
+<text x="452" y="8" text-anchor="end" font-weight="700" font-size="25">0</text></g>
+</g></svg>

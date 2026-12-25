@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="232" viewBox="0 0 480 232">
+<title>Языки по объёму кода</title>
+<rect x=".75" y=".75" width="478.5" height="230.5" rx="19" fill="#171827" stroke="#38384F" stroke-width="1.5"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#F6F5FF">
+<text x="26" y="40" font-weight="700" font-size="21">Языки по объёму кода</text>
+<text x="451" y="39" text-anchor="end" font-family="monospace" font-size="13" fill="#A99BFF">/ 02</text>
+<path d="M26 57H454" stroke="#38384F"/>
+<g transform="translate(99 144)"><circle r="60" fill="none" stroke="#9D8BFF" stroke-width="17" pathLength="100" stroke-dasharray="76.839950 100" stroke-dashoffset="0.000000" transform="rotate(-90)"/>
+<circle cx="105" cy="-60.0" r="5" fill="#9D8BFF"/>
+<text x="119" y="-55.0" font-size="16" fill="#D6D8E9">C++</text>
+<text x="353" y="-55.0" font-size="16" text-anchor="end" font-weight="600">76,8%</text><circle r="60" fill="none" stroke="#56D6D1" stroke-width="17" pathLength="100" stroke-dasharray="13.442651 100" stroke-dashoffset="-76.839950" transform="rotate(-90)"/>
+<circle cx="105" cy="-36.0" r="5" fill="#56D6D1"/>
+<text x="119" y="-31.0" font-size="16" fill="#D6D8E9">C#</text>
+<text x="353" y="-31.0" font-size="16" text-anchor="end" font-weight="600">13,4%</text><circle r="60" fill="none" stroke="#679FFA" stroke-width="17" pathLength="100" stroke-dasharray="5.658495 100" stroke-dashoffset="-90.282601" transform="rotate(-90)"/>
+<circle cx="105" cy="-12.0" r="5" fill="#679FFA"/>
+<text x="119" y="-7.0" font-size="16" fill="#D6D8E9">CSS</text>
+<text x="353" y="-7.0" font-size="16" text-anchor="end" font-weight="600">5,7%</text><circle r="60" fill="none" stroke="#FFB867" stroke-width="17" pathLength="100" stroke-dasharray="3.310615 100" stroke-dashoffset="-95.941096" transform="rotate(-90)"/>
+<circle cx="105" cy="12.0" r="5" fill="#FFB867"/>
+<text x="119" y="17.0" font-size="16" fill="#D6D8E9">PowerShell</text>
+<text x="353" y="17.0" font-size="16" text-anchor="end" font-weight="600">3,3%</text><circle r="60" fill="none" stroke="#F28CB9" stroke-width="17" pathLength="100" stroke-dasharray="0.645926 100" stroke-dashoffset="-99.251710" transform="rotate(-90)"/>
+<circle cx="105" cy="36.0" r="5" fill="#F28CB9"/>
+<text x="119" y="41.0" font-size="16" fill="#D6D8E9">JavaScript</text>
+<text x="353" y="41.0" font-size="16" text-anchor="end" font-weight="600">0,6%</text><circle r="60" fill="none" stroke="#A9B6D0" stroke-width="17" pathLength="100" stroke-dasharray="0.102363 100" stroke-dashoffset="-99.897637" transform="rotate(-90)"/>
+<circle cx="105" cy="60.0" r="5" fill="#A9B6D0"/>
+<text x="119" y="65.0" font-size="16" fill="#D6D8E9">Batchfile</text>
+<text x="353" y="65.0" font-size="16" text-anchor="end" font-weight="600">0,1%</text><text text-anchor="middle" y="9" font-size="25" font-weight="700">C++</text></g>
+</g></svg>

@@ -1,32 +1,17 @@
-<h1 align="center">Hi there, I'm <a target="_blank">vasyusha</a>
-<img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32"/></h1>
-<h1 align="center">I'm from Russia :ru:</h1>
-<hr></hr>
-<h3 align="left">- :computer: I work in the field of information modeling (BIM)!</h3>
-<h3 align="left">- :books: I am learning C++</h3>
-<h2 align="left">The tasks that I set for myself</h2>
-<h3 aling="left"> - Optimize work in the information modeling environment</h3>
-<h4 aling="left">-- :pushpin: Develop a plugin for <a href="https://www.autodesk.com/products/revit/overview/"> Autodesk Revit</a> - (priority)</h4>
-<h4 aling="left">-- :pushpin: Develop a plugin for <a href="https://renga.kupit-sapr.ru"> Renga</a></h4>
-<h4 aling="left">-- :pushpin: Create format viewer <a href="https://technical.buildingsmart.org">IFC</a> web version and desktop version</h4>
-<h3 aling="left">I'm working on the first task now :joy_cat:</h3>
-<hr></hr>
+![vasyusha — Разработка и автоматизация](assets/banner.svg)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=vasyusha&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+Привет! Пишу на C++ и C#. Создаю небольшие утилиты и инструменты для автоматизации работы с информационными моделями зданий.
 
-<!--
-**vasyusha/vasyusha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
-<!--
-Here are some ideas to get you started:
--->
-<!--
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Проекты
+
+**[VPlug](https://github.com/vasyusha/VPlug-Revit)** · Модульный плагин для Revit. Первая команда проверяет параметры элементов и показывает в HTML-отчёте, где есть ошибки и как их исправить.
+
+[Скачать VPlug](https://github.com/vasyusha/VPlug-Revit/releases/latest) · [Посмотреть примеры](https://github.com/vasyusha/VPlug-Revit#аудит-параметров)
+
+**[smart_shortcut](https://github.com/vasyusha/smart_shortcut)** · Эксперимент с умными ярлыками на C++.
+
+## Статистика
+
+<p><img width="49%" src="assets/github.svg" alt="Репозитории, коммиты и звёзды"> <img width="49%" src="assets/languages.svg" alt="Доля языков по объёму кода"></p>
+
+<sub>Мои публичные репозитории без форков. Коммиты учитываются в основных ветках.</sub>
