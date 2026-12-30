@@ -8,6 +8,10 @@
 
 [Скачать VPlug](https://github.com/vasyusha/VPlug-Revit/releases/latest) · [Посмотреть примеры](https://github.com/vasyusha/VPlug-Revit#аудит-параметров)
 
+**[JsonConfigurator](https://github.com/vasyusha/JsonConfigurator)** · Визуальный редактор JSON для Windows. Можно собрать документ с нуля или заполнить готовую форму. Для аудита в VPlug есть отдельный пресет с выбором параметров из ФОП.
+
+[Скачать для Windows x64](https://github.com/vasyusha/JsonConfigurator/releases/download/v1.0.0-beta.1/JsonConfigurator-win-x64.zip) · [Что входит в бета-версию](https://github.com/vasyusha/JsonConfigurator/releases/tag/v1.0.0-beta.1) · [Посмотреть демонстрацию](https://github.com/vasyusha/JsonConfigurator#demo)
+
 **[smart_shortcut](https://github.com/vasyusha/smart_shortcut)** · Эксперимент с умными ярлыками на C++.
 
 ## Статистика
